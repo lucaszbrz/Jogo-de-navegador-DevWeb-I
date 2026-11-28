@@ -4,30 +4,34 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Jogo da Memória</title>
-  <link rel="stylesheet" href="css/estilo.css"><!DOCTYPE html>
-<html lang="pt-BR">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Jogo da Memória</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/estilo.css">
 </head>
 <body>
   <main>
     <h1>Jogo da Memória</h1>
-    <p>Jogadas: <strong id="jogadas">0</strong></p>
-    <div id="tabuleiro"></div>
-    <p id="mensagem"></p>
-  </main>
-  <script src="js/jogo.js"></script>
-</body>
-</html>
 
-</head>
-<body>
-  <main>
-    <h1>Jogo da Memória</h1>
+    <section class="instrucoes">
+      <h2>Como jogar</h2>
+      <ol>
+        <li>Clique em duas cartas para virá-las.</li>
+        <li>Se forem iguais, o par fica verde e permanece aberto.</li>
+        <li>Se forem diferentes, elas se escondem de novo.</li>
+        <li>Ache os 8 pares com o menor número de jogadas.</li>
+      </ol>
+    </section>
+
+    <p class="placar">
+      Jogadas: <strong id="jogadas">0</strong>
+      &nbsp;|&nbsp;
+      Recorde: <strong id="recorde">-</strong>
+    </p>
+
     <div id="tabuleiro"></div>
+    <p id="mensagem" role="status"></p>
+    <button id="reiniciar" type="button">Novo jogo</button>
   </main>
   <script src="js/jogo.js"></script>
 </body>
